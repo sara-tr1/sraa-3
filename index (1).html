@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا | عيادة الدكتور حسام يحيى الكعبي</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <p class="logo">عيادة الدكتور حسام يحيى الكعبي لطب الأسنان</p>
+        <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html" class="active" aria-current="page">اتصل بنا</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>اتصل بنا</h1>
+            <form id="contact-form" novalidate>
+                <label for="name">الاسم</label>
+                <input type="text" id="name" name="name">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" name="email">
+                <label for="subject">الموضوع</label>
+                <input type="text" id="subject" name="subject">
+                <label for="message">الرسالة</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+                <button type="submit" class="button">إرسال</button>
+                <p id="result" role="status"></p>
+            </form>
+        </section>
+        <section>
+            <h2>معلومات العيادة</h2>
+            <ul>
+                <li>العنوان: شارع 30، الحلة، بابل</li>
+                <li>الهاتف: <span dir="ltr">0772 507 1571</span></li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>العنوان: شارع 30، الحلة، بابل</p>
+        <p>الهاتف: <span dir="ltr">0772 507 1571</span></p>
+    </footer>
+    <script src="js.js"></script>
+</body>
+</html>
